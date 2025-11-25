@@ -1,0 +1,74 @@
+:: Scene2.1
+<<set $step = 0>>
+
+<<set _scene = [
+ { "speaker": $coworker1, "side":"left", "avatar":"assets/images/coworker1.png",
+  "text":"Ey Luis, you look tired, hermano. You doing okay? You were quiet all morning." },
+
+{ "speaker": $player, "side":"left", "avatar":"assets/images/luis.png",
+  "text":"Just… a lot on my mind. The pastor told us yesterday we have sixty days to find a new place. The shelter has too many families waiting." },
+
+{ "speaker": $coworker2, "side":"left", "avatar":"assets/images/coworker2.png",
+  "text":"Sixty days? That’s nothing, man. The city doesn’t make it easy. Where are you gonna look?" },
+
+{ "speaker": $player, "side":"left", "avatar":"assets/images/luis.png",
+  "text":"I don’t know yet. People say some neighborhoods on the South Side or West Side are cheaper." },
+
+{ "speaker": $coworker1, "side":"left", "avatar":"assets/images/coworker1.png",
+  "text":"Cheaper, sure. But you gotta be careful. South Shore, Lawndale… those places got problems, bro. Abandoned buildings, long commutes, rough blocks." },
+
+{ "speaker": $player, "side":"left", "avatar":"assets/images/luis.png",
+  "text":"Yeah. I heard some neighbors aren’t friendly toward migrants." },
+
+{ "speaker": $coworker2, "side":"left", "avatar":"assets/images/coworker2.png",
+  "text":"It’s true. I did a job out in Lawndale last month. Some folks were cool, some… not so much. People can be territorial. And if they see you as an outsider? Eh." },
+
+{ "speaker": $player, "side":"left", "avatar":"assets/images/luis.png",
+  "text":"What about schools? My son is five. I don’t want him walking somewhere unsafe." },
+
+{ "speaker": $coworker1, "side":"left", "avatar":"assets/images/coworker1.png",
+  "text":"For schools… it depends. Some are decent, some are underfunded. You gotta check each one." },
+
+{ "speaker": $player, "side":"left", "avatar":"assets/images/luis.png",
+  "text":"And transport? I need to work. If I can’t get to job sites…" },
+
+{ "speaker": $coworker2, "side":"left", "avatar":"assets/images/coworker2.png",
+  "text":"South Shore’s okay if you’re near the Metra or the Red Line. Lawndale? Forget it. Long waits, unreliable buses." },
+
+{ "speaker": $coworker1, "side":"left", "avatar":"assets/images/coworker1.png",
+  "text":"But look, hermano… sometimes you just gotta take what you can. None of us came here for luxury. The first step is getting a roof. After that, you move up." },
+
+{ "speaker": $player, "side":"left", "avatar":"assets/images/luis.png",
+  "text":"Yeah… you’re right. We can’t stay in the church forever." },
+
+{ "speaker": $coworker2, "side":"left", "avatar":"assets/images/coworker2.png",
+  "text":"If you need anything—rides, help moving stuff—let us know. We got you." },
+
+{ "speaker": $player, "side":"left", "avatar":"assets/images/luis.png",
+  "text":"Thank you. Really." },
+
+{ "speaker": $coworker1, "side":"left", "avatar":"assets/images/coworker1.png",
+  "text":"So what’s your plan?" },
+
+{ "speaker": $player, "side":"left", "avatar":"assets/images/luis.png",
+  "text":"I think… we should at least go look." },
+
+{ "speaker": $player, "side":"left", "avatar":"assets/images/luis.png",
+  "text":"We need all options. Even the ones that scare us." },
+
+{ "speaker": $coworker2, "side":"left", "avatar":"assets/images/coworker2.png",
+  "text":"That’s the spirit, hermano. Go see for yourself. You’ll know in your gut." },
+
+{ "speaker": $player, "side":"left", "avatar":"assets/images/luis.png",
+  "text":"We’ll walk around tomorrow. Take a look." },
+
+{ "speaker": $coworker1, "side":"left", "avatar":"assets/images/coworker1.png",
+  "text":"Good luck, man. And tell Juana we’re praying for her and the baby." }
+]>>
+<<set $progress += 1>>
+
+<section id="dialogue-area"><<RenderScene _scene $step>></section>
+<section id="controls"><<NavControls _scene $step>></section>
+<<link "Continue">> <<goto "Scene2.1">><</link>>
+
+

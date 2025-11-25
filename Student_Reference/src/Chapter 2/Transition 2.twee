@@ -1,0 +1,101 @@
+::transition 1
+
+
+
+<center>
+<strong>
+The next day, Luis returns to work, still thinking about the pastor’s words. 
+His coworkers can tell something is wrong before he even speaks. 
+It doesn’t take long before Luis tells them what his family is facing.
+<<link "Continue?">> <<goto "Scene2.1">><</link>>
+
+</strong>
+</center>
+
+::Transition 2
+
+
+
+<center>
+<strong>
+ 
+ That night, the shelter is quieter than usual, and Marco has finally fallen asleep. 
+ Luis and Juana sit together in the dim room, both exhausted from the day. 
+ With no distractions left, they’re forced to talk honestly about what comes next.
+<<link "Continue?">> <<goto "Scene3.1">><</link>>
+
+</strong>
+</center>
+
+
+
+:: Transition 3
+
+
+
+<center>
+<strong>
+
+
+ Several weeks go by, and the search for housing becomes a daily routine. Luis works whatever jobs he can find while Juana keeps track of showings, applications, and rejections.  Their savings shrink as the deadline moves closer.
+ 
+<<link "Continue on?">> <<goto "Day4_FastForward">><</link>>
+
+</strong>
+</center>
+ 
+ 
+
+
+
+:: transition 4
+
+
+
+<center>
+<strong>
+
+Later that afternoon, the pastor checks in again, wanting to know how their search has been going.
+He’s heard from other families about the conditions of the apartments they’ve been offered and 
+worries Luis and Juana are facing the same problems. This time, the conversation is less about 
+deadlines and more about reality.
+
+ <<link "Continue on?">> <<goto "Day5">><</link>>
+
+</strong>
+</center>
+
+
+
+:: transition 5
+
+
+
+
+<strong>
+<center>
+
+
+A week later, Luis and Juana go to see another apartment.
+One looks plain from the outside but has potential. 
+They’ve learned not to expect much, but they know they can’t ignore any option now. 
+As they walk inside, both of them are hoping this one might finally be different.
+
+ <<link "Continue on?">> <<goto "Day6">><</link>>
+
+
+</strong>
+</center>
+
+
+
+::ENDING
+
+<strong>
+<center>
+    THE ENDING
+<<link "Try the long process yourself">>
+    <<run window.open("https://brodrigurz48.itch.io/tempimmigrationfinals", "_blank")>>
+<</link>>
+</strong>
+</center>

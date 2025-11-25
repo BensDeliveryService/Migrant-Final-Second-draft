@@ -1,0 +1,361 @@
+:: Scene3.1
+<<set $step = 0>>
+
+<<set _scene = [
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "There are a lot of boarded-up houses on this block. Some of these buildings look like no one has lived in them for years."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "There are a lot of boarded-up houses on this block. Some of these buildings look like no one has lived in them for years."
+  },
+   
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "There’s trash everywhere. I didn’t expect it to look this neglected. And I don’t see a bus stop anywhere."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "I checked the map… the nearest transit is a fifteen-minute walk. Maybe more."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "People keep staring at us. Do you see that man across the street? He hasn’t looked away once."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "Ignore it. We’re just walking."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "I don’t like how it feels. Someone just muttered something when we passed. I couldn’t hear what it was."
+  },
+  {
+    "speaker": $kid,
+    "side": "right",
+    "avatar": "assets/images/marco.png",
+    "text": "Papá, why is that house broken? The windows are gone."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "Some homes need repairs, mijo. Not everyone has the money to fix them."
+  },
+  {
+    "speaker": $kid,
+    "side": "right",
+    "avatar": "assets/images/marco.png",
+    "text": "But why does it look like that?"
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "Things are different in every neighborhood. Some places need more help than others."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "I want to keep Marco close. This doesn’t feel right. There are too many people staring."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "It’s not what I hoped either. But we should see everything before we judge it."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "I don’t want to live where we feel watched every step. Or where Marco asks why houses are falling apart."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "I know. We’ll talk about it. We don’t have to decide today."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "Look. There’s a building ahead. There’s a sign in the window."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "It says ‘For Rent.’"
+  }
+]>>
+
+<section id="dialogue-area"><<RenderScene _scene $step>></section>
+<section id="controls"><<NavControls _scene $step "Day3_Landlord">></section>
+
+:: Day3_Landlord
+<<set $step = 0>>
+
+<<set _scene = [
+  {
+    "speaker": $landlord,
+    "side": "left",
+    "avatar": "assets/images/landlord.png",
+    "text": "Yeah? What do you need?"
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "We saw the sign outside. We’re looking for an apartment. Is this unit available?"
+  },
+  {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "assets/images/landlord.png",
+    "text": "Maybe. Depends on who’s asking. Where do you work?"
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "I do painting jobs. Contract work. Different sites around the city."
+  },
+  {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "assets/images/landlord.png",
+    "text": "You got pay stubs? Any proof?"
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "Some. Not everything prints clean because jobs change each week."
+  },
+  {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "assets/images/landlord.png",
+    "text": "How many people?"
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "My wife, my son, and soon a baby."
+  },
+  {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "assets/images/landlord.png",
+    "text": "You got references?"
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "We can get a letter from our pastor."
+  },
+  {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "assets/images/landlord.png",
+    "text": "That’s not the same."
+  },
+
+    {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "assets/images/landlord.png",
+    "text": "Alright here's the deal, if you are actually serious about renting<br> I might as well show you the unit."
+  },
+  {
+    "speaker": $wife,
+    "side": "left",
+    "avatar": "assets/images/juana.png",
+    "text": "Is the heat working? The air in here feels cold."
+  },
+  {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "assets/images/landlord.png",
+    "text": "It works when it needs to. You don’t need heat yet anyway."
+  },
+  {
+    "speaker": $wife,
+    "side": "left",
+    "avatar": "assets/images/juana.png",
+    "text": "There’s mold on that wall. And the sink is cracked."
+  },
+  {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "assets/images/landlord.png",
+    "text": "It’s cheap rent. You can’t expect everything perfect. You want better, you pay more."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "How much is the rent?"
+  },
+  {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "assets/images/landlord.png",
+    "text": "Nine hundred. Cash preferred. If you have cash, we can make something work."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "What about repairing the heater? Can you get rid of the mold?"
+  },
+  {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "ass  ets/images/landlord.png",
+    "text": "Depends. If you stay long enough maybe. Depends if you pay on time."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "We need somewhere safe for the kids."
+  },
+  {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "assets/images/landlord.png",
+    "text": "Like I said. Cheap rent means you take it as it is."
+  },
+  {
+    "speaker": $wife,
+    "side": "left",
+    "avatar": "assets/images/juana.png",
+    "text": "We should go, Luis."
+  },
+  {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "assets/images/landlord.png",
+    "text": "Suit yourselves. Someone else will take it."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "Thank you for your time."
+  },
+  {
+    "speaker": $landlord,
+    "side": "right",
+    "avatar": "assets/images/landlord.png",
+    "text": "Whatever."
+  }
+]>>
+
+<section id="dialogue-area"><<RenderScene _scene $step>></section>
+<section id="controls"><<NavControls _scene $step "Day3_Night">></section>
+<<run setup.typeLine()>>
+
+
+:: Day3_Night
+<<set $step = 0>>
+
+<<set _scene = [
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "I don’t want to live in a place like that, Luis. Everything felt wrong. The building, the landlord, the way he spoke to us. I don’t want our children breathing mold or sleeping without heat."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "I know. I’m sorry. I thought maybe it would be better than it looked from outside."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "I’m scared we won’t find anywhere. The days are going so fast. I don’t want to bring a baby into a place that feels dangerous."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "I feel like I failed you today. I thought I could ask the right questions. I thought I could make it work. But nothing about that apartment was good."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "We need something safe. Something that doesn’t make me worry every second."
+  },
+  {
+    "speaker": $kid,
+    "side": "right",
+    "avatar": "assets/images/marco.png",
+    "text": "Mamá… I’m hungry. And I’m tired."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "We’ll eat soon, Marco. Just rest for a moment."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "Your back hurts again, doesn’t it?"
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "Yes. The more we walk, the worse it gets. I can’t keep doing this every day."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "We’ll figure out another plan. We’ll ask the shelter tomorrow if there’s any help left. Maybe there’s something we haven’t tried yet."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "I hope so. We need something, Luis."
+  },
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "We’ll look again tomorrow. We don’t stop trying."
+  }
+]>>
+
+<section id="dialogue-area"><<RenderScene _scene $step>></section>
+<section id="controls"><<NavControls _scene $step "Transition 3">></section>
+<<run setup.typeLine()>>

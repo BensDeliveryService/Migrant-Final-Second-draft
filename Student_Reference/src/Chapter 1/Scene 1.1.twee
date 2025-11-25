@@ -1,0 +1,141 @@
+:: Start
+<<set $step = 0>>
+<center>
+<strong>
+Luis and Juana came to Chicago from Guatemala with their five-year-old son, Marco, hoping to build a safer and more stable life. They’ve been living inside a church for months, sharing a small room while waiting for their work permits to be approved. Now that both adults finally have work authorization, the family is trying to move toward independence but affordable and adequate housing has been nearly impossible to find.
+</strong>
+</center>
+<<link "Start Story">> <<goto "Start1">><</link>>
+
+:: Start1 
+<<set $step = 0>>
+
+<<set _scene = [
+{
+  "speaker": $pastor,
+  "side": "left",
+  "avatar": "assets/images/pastor.png",
+  "text": "Luis… Juana… can I speak with both of you for a moment? It’s important."},
+ {
+  "speaker": $pastor,
+  "side": "left",
+  "avatar": "assets/images/pastor.png",
+  "text": "Luis… Juana… can I speak with both of you for a moment? It’s important."},
+
+{ "speaker": $wife,
+  "side": "right",
+  "avatar": "assets/images/juana.png",
+  "text": "Is everything okay, Pastor? Did something happen?"},
+{"speaker": $pastor,
+  "side": "left",
+  "avatar": "assets/images/pastor.png",
+  "text": "No, nothing like that. I just wanted to talk with you privately. You’ve both been with us here at the church for nearly a full year now. And we’ve been grateful to have you here, truly. You’ve brought warmth to this space."
+},
+{
+  "speaker": $player,
+  "side": "left",
+  "avatar": "assets/images/luis.png",
+  "text": "We appreciate everything you’ve done for us. We don’t know where we’d be without the church."
+},
+{  "speaker": $pastor,
+  "side": "left",
+  "avatar": "assets/images/pastor.png",
+  "text": "And we’re happy you’ve been safe here. But… with winter approaching again, more families have been coming to our doors. We only have so much room. And we have families sleeping in the hallway now, with babies."
+},
+{ "speaker": $wife,
+  "side": "right",
+  "avatar": "assets/images/juana.png",
+  "text": "So you’re saying we need to leave..."
+},
+{
+  "speaker": $pastor,
+  "side": "left",
+  "avatar": "assets/images/pastor.png",
+  "text": "Not immediately. I would never throw you out. But you and Luis both have your work permits now, and that gives you possibilities many of our new arrivals don’t yet have. I’m asking you to begin looking for an apartment. The church can give you sixty days—two months—to find a place for your family."
+},
+{
+  "speaker": $kid,
+  "side": "right",
+  "avatar": "assets/images/marco.png",
+  "text": "Papá… why are we moving? Is someone taking our room?"
+},
+{
+  "speaker": $player,
+  "side": "left",
+  "avatar": "assets/images/luis.png",
+  "text": "No, no, mijo… nobody is taking anything. We just… need to find a new place to live. A place just for us."
+},
+{
+  "speaker": $kid,
+  "side": "right",
+  "avatar": "assets/images/marco.png",
+  "text": "But I like our room! I don't want to give it up!"
+},
+{
+  "speaker": $wife,
+  "side": "right",
+  "avatar": "assets/images/juana.png",
+  "text": "I know, mi amor. I like it too. But sometimes we have to move, even if we don’t want to."
+},
+{
+  "speaker": $player,
+  "side": "left",
+  "avatar": "assets/images/luis.png",
+  "text": "Pastor… we understand. We knew this day would come. We just thought we’d have more time."
+},
+{
+  "speaker": $pastor,
+  "side": "left",
+  "avatar": "assets/images/pastor.png",
+  "text": "I wish I could give you more. I truly do. You’re a good family. But the need is great, and you are among the few who have the ability to take the next step. And I believe you can do this. You’re strong, both of you."
+},
+{
+  "speaker": $wife,
+  "side": "right",
+  "avatar": "assets/images/juana.png",
+  "text": " I— I don’t know how we’ll find something in time. Everything is so expensive. And the baby… Pastor, I’m exhausted all the time."
+},
+{
+  "speaker": $pastor,
+  "side": "left",
+  "avatar": "assets/images/pastor.png",
+  "text": "Juana… I know it’s hard. And I’m not abandoning you. I’ll write letters of support if landlords need them. I’ll vouch for your family. You won’t be doing this alone."
+},
+{
+  "speaker": $player,
+  "side": "left",
+  "avatar": "assets/images/luis.png",
+  "text": " We’ll try. We’ll start looking right away."
+},
+{
+  "speaker": $pastor,
+  "side": "left",
+  "avatar": "assets/images/pastor.png",
+  "text": "That’s all I can ask. And I promise, you will always have this place as a spiritual home, even after you move out."
+},
+{
+  "speaker": $kid,
+  "side": "right",
+  "avatar": "assets/images/marco.png",
+  "text": "Are we leaving today?"
+},
+{
+  "speaker": $player,
+  "side": "left",
+  "avatar": "assets/images/luis.png",
+  "text": "No, mijo. Not today."
+},
+{
+  "speaker": $wife,
+  "side": "right",
+  "avatar": "assets/images/juana.png",
+  "text": " But soon."
+}
+]>>
+
+
+<<set $progress += 1>>
+
+<section id="dialogue-area"><<RenderScene _scene $step>></section>
+<section id="controls"><<NavControls _scene $step "transition 1">></section>
+<<run setup.typeLine()>>

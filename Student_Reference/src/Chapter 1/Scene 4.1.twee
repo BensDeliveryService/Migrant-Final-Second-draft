@@ -1,0 +1,122 @@
+:: Day4_FastForward
+<<set $step = 0>>
+
+
+
+<<set _scene = [
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "It’s been weeks already. I keep taking whatever paint jobs I can, but it’s never enough. One day I’m on the South Side, the next day I’m patching walls in someone’s basement. I’m grateful for the work, but it’s barely covering what we need."
+  },
+   {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "It’s been weeks already. I keep taking whatever paint jobs I can, but it’s never enough. One day I’m on the South Side, the next day I’m patching walls in someone’s basement. I’m grateful for the work, but it’s barely covering what we need."
+  },
+
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "And every application costs money. We’ve paid for three already, and none of those landlords called back. Every time we try, it feels like we’re throwing away what little we have."
+  },
+
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "I know. And Marco needed winter clothes. That took most of what I earned last week. Gloves, boots, a coat… it all adds up faster than I expected."
+  },
+
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "And then the showings. The train rides, the bus fares, the time you miss work just to see an apartment that turns out to be falling apart. We’re losing money before we even get inside the door."
+  },
+
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "I wish I could do more. I feel like every day slips away while we’re still in the same place. I work all day, and when I get home, you’re exhausted, Marco’s tired, and we barely have the energy to talk about the next place to visit."
+  },
+
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "We’re moving in circles. We walk through a neighborhood and hope for something better, but then everything is wrong. Too small. Too damaged. Too expensive. Or the landlord looks at us like we don’t belong there."
+  },  
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "And the landlords don’t make it easy. They want pay stubs, perfect credit, references. All things we don’t have. And when they see us, I can tell they already made up their minds."
+  },
+
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "I’m worried, Luis. The baby’s coming soon. I can feel her kicking more. My back hurts every day. Marco can’t keep living with this uncertainty. And neither can we."
+  },
+
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "We’re running out of time. Every time I try to save a little, something happens. A tool breaks. A landlord demands an application fee. Marco needs medicine. It feels like life is taking from us faster than we can catch up."
+  },
+
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "I don’t want to give birth like this. I don’t want to bring a newborn into a place where we’re counting down days until we have to leave."
+  },
+
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "But we’re not giving up. There has to be something out there. Some landlord willing to give us a chance. Some building that’s safe enough. Some neighborhood where we don’t feel watched or unwanted."
+  },
+
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "We have to find something soon. We can’t keep spending money we don’t have. And we can’t keep waking up every day wondering if tomorrow will be the day we run out of options."
+  },
+
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "Then we keep looking. Even when it feels impossible. Even when we’re tired. We just keep going."
+  },
+
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "It has to be soon, Luis. We don’t have many chances left."
+  },
+
+  {
+    "speaker": $player,
+    "side": "left",
+    "avatar": "assets/images/luis.png",
+    "text": "I know. But we’re not letting this be the end. We’ll find something. We have to."
+  }
+]>>
+
+
+<section id="dialogue-area"><<RenderScene _scene $step>></section>
+<section id="controls"><<NavControls _scene $step "transition 4">></section>
+<<run setup.typeLine()>>
+

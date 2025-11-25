@@ -1,0 +1,161 @@
+:: Day5
+<<set $step = 0>>
+<<set _scene = [
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "Luis, Juana, do you have a moment? I wanted to ask how your search has been going."
+  },
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "Luis, Juana, do you have a moment? I wanted to ask how your search has been going."
+  },
+  
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "Luis, Juana, do you have a moment? I wanted to ask how your search has been going."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "We’ve been seeing places. Not many good ones. Some are falling apart, some are too small, and the better ones go to people with perfect paperwork."
+  },
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "So nothing promising yet?"
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "Nothing that feels safe enough. Some apartments look fine on the outside, then inside there’s mold, broken windows, or the heat doesn’t work."
+  },
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "I’m sorry to hear that. Unfortunately, that matches what others have been finding too. The stock of affordable units is low, and the stock of adequate ones is even smaller."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "‘Adequate’ feels like the key word. We can find places we can afford, but not places where we’d feel okay raising our kids."
+  },
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "That’s the reality many families here face. The price may be low, but the conditions don’t meet basic needs. And landlords know there are more renters than apartments, so they don’t feel pressured to fix anything."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "We had a landlord tell us the heat ‘works when it needs to.’ Another told us the mold would go away on its own."
+  },
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "Yes… I’ve heard stories like that too. It’s unacceptable, but very common. I wish I could say landlords are required to make things livable, but the enforcement is slow, and many families can’t wait."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "It feels like the more we look, the fewer options we have left."
+  },
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "I understand. But you are making progress. You’re learning where to look, what to avoid, what questions to ask. That matters. It means you’re getting closer to finding something that works."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "Is anyone else having better luck?"
+  },
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "A few have found places, but most are in the same situation as you. Limited choices, long lists, and too many people competing for too few homes."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "We just keep seeing the same problems. Too expensive or too broken."
+  },
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "That’s the shortage. Not just affordable housing — adequate housing. Apartments that don’t put your family in danger. Those are rare, especially in winter when everyone is scrambling to find shelter."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "So what do we do now?"
+  },
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "Keep looking, but don’t rush into something unsafe. You need a place where the baby will be alright, where Marco can sleep without worrying, and where you can stay more than a few months."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "We’re trying to balance that with the time we have left."
+  },
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "I know. And we’re here to support you however we can. I just wanted to check in, hear what you’ve seen, and make sure you’re not doing this alone."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "We appreciate that. It helps to talk about it."
+  },
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "I’m glad. And when you have another showing or need someone to look over a lease, bring it to me. I’ll help however I can."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "Thank you, Pastor. We’ll keep going."
+  },
+  {
+    "speaker": $pastor,
+    "side": "left",
+    "avatar": "assets/images/pastor.png",
+    "text": "And when something even looks promising, come tell me right away. We’ll figure it out together."
+  }
+]>>
+
+<section id="dialogue-area"><<RenderScene _scene $step>></section>
+<section id="controls"><<NavControls _scene $step "transition 5">></section>
+<<run setup.typeLine()>>
+
+

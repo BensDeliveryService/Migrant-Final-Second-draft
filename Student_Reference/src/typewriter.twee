@@ -1,0 +1,24 @@
+:: Typewriter [script]
+setup.typeLine = function () {
+    var $src = $('#source-line');     // hidden full text
+    var $dest = $('.typewriter');     // the visible text area
+    if (!$src.length || !$dest.length) {
+        return;
+    }
+    var text = $src.text();
+    $src.remove();
+    var i = 0;
+    var speed = 28; // ms per character — adjust to taste
+    $dest.text('');
+    if (setup._typeTimer) {
+        clearInterval(setup._typeTimer);
+    }
+
+    setup._typeTimer = setInterval(function () {
+        i++;
+        $dest.text(text.slice(0, i));
+        if (i >= text.length) {
+            clearInterval(setup._typeTimer);
+        }
+    }, speed);
+};

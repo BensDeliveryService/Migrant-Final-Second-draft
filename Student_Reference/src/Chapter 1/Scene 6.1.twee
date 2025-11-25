@@ -1,0 +1,221 @@
+:: Day6
+<<set $step = 0>>
+
+<<set _scene = [
+  {
+    "speaker": "",
+    "side": "center",
+    "avatar": "",
+    "text": "A week later, Luis and Juana visit another listing—a plain one-bedroom on a quiet block. They’ve learned not to expect much, but they know they can’t ignore any option now. As they step inside, both hope this apartment might finally be different."
+  },
+  
+
+  {
+    "speaker": $landlord,
+    "side": "left",
+    "avatar": "assets/images/landlord.png",
+    "text": "You’re here for the one-bedroom? Come in, but watch your step. The floor’s uneven near the entrance."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "Thank you. We just want to take a look."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "The walls… they look freshly painted."
+  },
+  {
+    "speaker": $landlord,
+    "side": "left",
+    "avatar": "assets/images/landlord.png",
+    "text": "Yeah, did that last month. Covered up some water stains. Roof shouldn’t leak anymore. Shouldn't."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "Is the heat working?"
+  },
+  {
+    "speaker": $landlord,
+    "side": "left",
+    "avatar": "assets/images/landlord.png",
+    "text": "It’s on a boiler system. Works fine in the winter, sometimes too hot. You just open a window if it gets stuffy."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "The kitchen is small."
+  },
+  {
+    "speaker": $landlord,
+    "side": "left",
+    "avatar": "assets/images/landlord.png",
+    "text": "Everything’s small at this price. You won’t find anything bigger unless you go farther south. This is what you get in this neighborhood."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "And the windows?"
+  },
+  {
+    "speaker": $landlord,
+    "side": "left",
+    "avatar": "assets/images/landlord.png",
+    "text": "Two of them stick. You have to push hard. I can replace the locks if that’s important."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "The bathroom… it’s clean. Small, but clean."
+  },
+  {
+    "speaker": $landlord,
+    "side": "left",
+    "avatar": "assets/images/landlord.png",
+    "text": "I had someone come in last week. New caulk, fixed the toilet. Should be fine for a while."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "What’s the rent again?"
+  },
+  {
+    "speaker": $landlord,
+    "side": "left",
+    "avatar": "assets/images/landlord.png",
+    "text": "Eight-fifty. Heat included. Water included. You pay electric. No laundry, though. Laundromat’s two blocks away."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "Eight-fifty… It’s less than the others."
+  },
+  {
+    "speaker": $landlord,
+    "side": "left",
+    "avatar": "assets/images/landlord.png",
+    "text": "That’s why it won’t be empty for long."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "We’ve seen worse places."
+  },
+  {
+    "speaker": $landlord,
+    "side": "left",
+    "avatar": "assets/images/landlord.png",
+    "text": "I’m not promising luxury. This is a starter place. People stay a year or two, then move on. It’s meant to be temporary. But it’s livable."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "Luis… the bedroom is small, but we could fit a crib."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "And the windows open. And the heat works."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "It’s not perfect. But it feels safer than the others we’ve seen."
+  },
+  {
+    "speaker": $landlord,
+    "side": "left",
+    "avatar": "assets/images/landlord.png",
+    "text": "If you want it, you’ll need the application and the deposit ready. I’m not holding it. First come, first served."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "Can we think about it for a moment? Just us two?"
+  },
+  {
+    "speaker": $landlord,
+    "side": "left",
+    "avatar": "assets/images/landlord.png",
+    "text": "Sure. I’ll be in the hallway."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "Luis… it isn’t the place I dreamed of. But… it’s okay. It’s not dangerous. It’s not falling apart."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "It’s the first place where I didn’t feel afraid for you and the kids. It’s small, and it’s old, but it’s ours if we take it."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "We could make it warm. We could make it ours."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "We can start here. Just for now. Just until we’re stronger."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "Then let’s take it. We need a place. And this one… this one we can live in."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "Alright. I’ll tell him."
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "Luis?"
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "Yeah?"
+  },
+  {
+    "speaker": $wife,
+    "side": "right",
+    "avatar": "assets/images/juana.png",
+    "text": "I feel relief. Even if it’s small. Even if it’s not perfect. I feel like we’re finally getting somewhere."
+  },
+  {
+    "speaker": $player,
+    "side": "right",
+    "avatar": "assets/images/luis.png",
+    "text": "So do I."
+  }
+]>>
+
+<section id="dialogue-area"><<RenderScene _scene $step>></section>
+<section id="controls"><<NavControls _scene $step "ENDING">></section>
+<<run setup.typeLine()>>
